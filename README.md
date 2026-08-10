@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there👋, It is me thhansana.
 
-<!--
-**thhansana/thhansana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Thisas Hansana. I am Computer Science Undergraduate at University of Colombo School of Computing and this repository is my personal GitHub profile repo where I showcase projects, experiments, and code samples I work on.
 
-Here are some ideas to get you started:
+I'm interested in:
+- 💻 Operating Systems & low-level programming with **C** and **C++**
+- 🐧 Linux, Docker & Virtualization
+- 🌐 Web Development — **HTML, CSS, JavaScript, PHP**, and currently leveling up with **React** and **Next.js**
+- 🤖 Machine Learning and AI — From classic algorithms (regression, ensembles) to neural networks
+- 🔐 Networking & Security — currently working on my 4th year research project combining **Machine Learning with Networking**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contact
+- GitHub: https://github.com/thhansana
+- Email: thisashansana@gmail.com
